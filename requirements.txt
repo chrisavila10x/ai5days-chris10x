@@ -1,0 +1,18 @@
+# Core runtime dependencies (aligned with google-adk==2.15.1)
+google-adk>=2.15.0,<3
+google-genai>=2.34,<3
+pydantic>=2.12,<3
+python-dotenv>=1.0,<2
+aiosqlite>=0.21
+opentelemetry-api>=1.39,<=1.45.2
+opentelemetry-sdk>=1.39,<=1.45.2
+jsonschema>=4.23,<5
+pillow>=11.0
+
+# Development & verification tools
+pytest>=8.3
+pytest-asyncio>=0.24
+ruff>=0.8
+
+# Optional GCP Secret Manager support:
+#   pip install ".[gcp]"

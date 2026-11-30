@@ -1,0 +1,17 @@
+[
+  {
+    "name": "calendar_golden_cadence",
+    "description": "Golden calendar: 26 episodes, 14-day cadence, sequential numbering.",
+    "expect": {"episodes": 26, "cadence_days": 14, "first_date": "2027-01-14"}
+  },
+  {
+    "name": "scripts_golden_shape",
+    "description": "Golden scripts: exactly two episodes, two hosts, >=1500 spoken words, ~15 minutes.",
+    "expect": {"episodes": 2, "min_words": 1500, "speakers": ["Sofía", "Mateo"], "target_minutes": 15}
+  },
+  {
+    "name": "assets_golden_presence",
+    "description": "Golden assets: PNG cover and WAV audio exist for each produced episode.",
+    "expect": {"image": "assets/images/episode_{nn}.png", "audio": "assets/audio/episode_{nn}.wav"}
+  }
+]
