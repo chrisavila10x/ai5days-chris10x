@@ -1,0 +1,241 @@
+{
+  "podcast_title": "Transformación de IA en LATAM",
+  "language": "es-419",
+  "cadence": "biweekly",
+  "episodes": [
+    {
+      "episode_number": 1,
+      "release_date": "2027-01-14",
+      "title": "El mapa de la inteligencia artificial en América Latina",
+      "latam_region_or_country": "América Latina (Regional)",
+      "topic_summary": "Exploramos el estado actual de la adopción de inteligencia artificial en la región, analizando brechas de infraestructura y oportunidades de crecimiento sostenible. Presentamos un panorama ilustrativo sobre cómo las organizaciones están pasando de los proyectos piloto a la integración real.",
+      "guest_archetype": "Directora de investigación de un observatorio regional ficticio de tecnología y desarrollo",
+      "visual_theme": "Mapa estilizado de América Latina iluminado con nodos de datos interconectados en tonos azul cobalto y ámbar"
+    },
+    {
+      "episode_number": 2,
+      "release_date": "2027-01-28",
+      "title": "Revolución silenciosa: IA en la banca y el ecosistema fintech",
+      "latam_region_or_country": "México y Brasil",
+      "topic_summary": "Analizamos cómo los modelos predictivos y la automatización están transformando la inclusión financiera, la evaluación de riesgo crediticio y la prevención de fraude en la región. Discutimos casos sintéticos de neobancos que atienden a poblaciones históricamente no bancarizadas.",
+      "guest_archetype": "Vicepresidente de ciencia de datos de una plataforma fintech regional ficticia",
+      "visual_theme": "Monedas digitales abstractas y flujos de seguridad biométrica sobre un fondo de arquitectura financiera moderna"
+    },
+    {
+      "episode_number": 3,
+      "release_date": "2027-02-11",
+      "title": "Cosechas inteligentes: agroindustria y precisión climática",
+      "latam_region_or_country": "Argentina y Uruguay",
+      "topic_summary": "Revisamos el uso de visión por computadora, sensores satelitales y modelos climáticos para optimizar el rendimiento agrícola y gestionar recursos hídricos. Examinamos ejemplos ficticios de cooperativas rurales que adoptan herramientas accesibles de diagnóstico de suelos.",
+      "guest_archetype": "Ingeniero agrónomo fundador de una startup ficticia de agrotecnología",
+      "visual_theme": "Campos de cultivo vistos desde un dron con capas superpuestas de análisis térmico y datos hídricos"
+    },
+    {
+      "episode_number": 4,
+      "release_date": "2027-02-25",
+      "title": "Diagnóstico oportuno: salud pública y telemedicina asistida",
+      "latam_region_or_country": "Colombia",
+      "topic_summary": "Abordamos cómo los algoritmos de apoyo al diagnóstico y el triaje automatizado están ayudando a descongestionar clínicas rurales y hospitales urbanos. Reflexionamos sobre la validación clínica y la protección de datos sensibles de los pacientes.",
+      "guest_archetype": "Médica salubrista y líder de informática clínica en una red hospitalaria ficticia",
+      "visual_theme": "Estetoscopio fusionado con ondas de señal digital e imágenes médicas estilizadas en tonos verde esmeralda"
+    },
+    {
+      "episode_number": 5,
+      "release_date": "2027-03-11",
+      "title": "Aulas adaptativas: personalización del aprendizaje escolar",
+      "latam_region_or_country": "Chile",
+      "topic_summary": "Conversamos sobre plataformas educativas que adaptan los contenidos al ritmo de cada estudiante y apoyan a los docentes en la planificación pedagógica. Analizamos cómo evitar que la tecnología amplíe la brecha educativa en zonas vulnerables.",
+      "guest_archetype": "Pedagoga e investigadora de un laboratorio ficticio de innovación educativa",
+      "visual_theme": "Un libro abierto del que emergen rutas de aprendizaje ramificadas y símbolos geométricos luminosos"
+    },
+    {
+      "episode_number": 6,
+      "release_date": "2027-03-25",
+      "title": "Infraestructura crítica: centros de datos, nube y energía limpia",
+      "latam_region_or_country": "Cono Sur",
+      "topic_summary": "Estudiamos los desafíos físicos detrás de la inteligencia artificial: capacidad de cómputo, latencia, consumo energético y enfriamiento sostenible. Presentamos escenarios ilustrativos de inversión en energía renovable para alimentar nuevos centros de procesamiento.",
+      "guest_archetype": "Arquitecto de infraestructura en nube y sostenibilidad de un consorcio energético ficticio",
+      "visual_theme": "Servidores modernos integrados en un paisaje de turbinas eólicas y paneles solares andinos"
+    },
+    {
+      "episode_number": 7,
+      "release_date": "2027-04-08",
+      "title": "Regulación en marcha: marcos legales y gobernanza responsable",
+      "latam_region_or_country": "Perú y Costa Rica",
+      "topic_summary": "Comparamos las distintas propuestas legislativas en la región para regular el uso ético de sistemas automatizados sin frenar la innovación local. Discutimos el concepto de cajas de arena regulatorias a través de experiencias simuladas.",
+      "guest_archetype": "Abogada especialista en derecho digital y asesora de políticas públicas en un instituto ficticio",
+      "visual_theme": "Una balanza de justicia construida con circuitos integrados y documentos digitales translúcidos"
+    },
+    {
+      "episode_number": 8,
+      "release_date": "2027-04-22",
+      "title": "El reto del talento: formación, retención y reconversión laboral",
+      "latam_region_or_country": "América Latina (Regional)",
+      "topic_summary": "Analizamos cómo las empresas y universidades están cerrando la brecha de habilidades técnicas y de gestión para implementar proyectos de datos. Exploramos programas ficticios de capacitación rápida para trabajadores de sectores tradicionales.",
+      "guest_archetype": "Director de talento y futuro del trabajo en una alianza empresarial ficticia",
+      "visual_theme": "Siluetas humanas colaborando con herramientas digitales y engranajes de conocimiento en tonos cálidos"
+    },
+    {
+      "episode_number": 9,
+      "release_date": "2027-05-06",
+      "title": "Logística de última milla y comercio electrónico inteligente",
+      "latam_region_or_country": "México",
+      "topic_summary": "Descubrimos cómo la optimización de rutas en tiempo real y la predicción de inventario permiten sortear la compleja geografía urbana de nuestras megaciudades. Ilustramos el impacto en pequeñas y medianas empresas comercializadoras.",
+      "guest_archetype": "Gerente de operaciones logísticas de una plataforma ficticia de comercio minorista",
+      "visual_theme": "Red urbana nocturna con trazos luminosos que representan rutas de entrega optimizadas"
+    },
+    {
+      "episode_number": 10,
+      "release_date": "2027-05-20",
+      "title": "Minería 4.0: seguridad operativa y mantenimiento predictivo",
+      "latam_region_or_country": "Chile y Perú",
+      "topic_summary": "Examinamos la aplicación de gemelos digitales, vehículos autónomos y sensores predictivos para reducir accidentes y optimizar la extracción de minerales estratégicos. Evaluamos también el monitoreo ambiental automatizado en zonas de alta montaña.",
+      "guest_archetype": "Ingeniera de automatización industrial en una compañía minera ficticia de la cordillera",
+      "visual_theme": "Cordillera de los Andes con una representación holográfica de maquinaria autónoma y sensores sísmicos"
+    },
+    {
+      "episode_number": 11,
+      "release_date": "2027-06-03",
+      "title": "Lenguaje propio: modelos de voz y texto para el español y lenguas indígenas",
+      "latam_region_or_country": "Guatemala, Bolivia y Paraguay",
+      "topic_summary": "Hablamos sobre la importancia de entrenar modelos lingüísticos que comprendan los modismos locales y preserven lenguas originarias como el quechua, guaraní y lenguas mayas. Presentamos un proyecto sintético de traducción comunitaria para servicios públicos.",
+      "guest_archetype": "Lingüista computacional coordinadora de un colectivo ficticio de preservación cultural digital",
+      "visual_theme": "Tejidos tradicionales andinos y mesoamericanos cuyas hebras se transforman en ondas de sonido y código"
+    },
+    {
+      "episode_number": 12,
+      "release_date": "2027-06-17",
+      "title": "Gobierno digital y atención ciudadana sin burocracia",
+      "latam_region_or_country": "Uruguay y Panamá",
+      "topic_summary": "Revisamos cómo las administraciones públicas pueden utilizar asistentes conversacionales y análisis documental para agilizar trámites, licitaciones y servicios municipales. Subrayamos la transparencia algorítmica como requisito para la confianza ciudadana.",
+      "guest_archetype": "Coordinador de transformación digital de una agencia gubernamental ficticia",
+      "visual_theme": "Edificio cívico clásico rodeado de interfaces ciudadanas accesibles y puentes de luz"
+    },
+    {
+      "episode_number": 13,
+      "release_date": "2027-07-01",
+      "title": "Pequeñas empresas, grandes datos: democratización de herramientas",
+      "latam_region_or_country": "Ecuador y República Dominicana",
+      "topic_summary": "A mitad de año, nos enfocamos en las pymes: cómo los comercios familiares, talleres y empresas de servicios adoptan soluciones de bajo costo para atención al cliente y contabilidad. Desmitificamos la idea de que la tecnología avanzada es solo para corporativos.",
+      "guest_archetype": "Consultora de digitalización para microempresas en una cámara de comercio ficticia",
+      "visual_theme": "Un taller artesanal y una tienda de barrio conectados a un panel digital sencillo y amigable"
+    },
+    {
+      "episode_number": 14,
+      "release_date": "2027-07-15",
+      "title": "Ciberseguridad y defensa frente a fraudes sintéticos",
+      "latam_region_or_country": "Brasil y Colombia",
+      "topic_summary": "Analizamos el doble filo de la tecnología: el uso de sistemas inteligentes para detectar intrusiones en tiempo real frente al auge de suplantaciones de voz y video. Compartimos protocolos ficticios de respuesta a incidentes para organizaciones medianas.",
+      "guest_archetype": "Especialista en seguridad ofensiva y defensiva de un centro de respuesta cibernética ficticio",
+      "visual_theme": "Escudo digital refractando haces de luz y patrones de verificación criptográfica en tonos oscuros"
+    },
+    {
+      "episode_number": 15,
+      "release_date": "2027-07-29",
+      "title": "Transición energética y redes eléctricas inteligentes",
+      "latam_region_or_country": "Costa Rica y Uruguay",
+      "topic_summary": "Exploramos cómo los algoritmos de predicción de demanda y generación renovable permiten equilibrar las redes eléctricas nacionales ante variaciones climáticas. Presentamos simulaciones sobre integración de electromovilidad y microgeneración distribuida.",
+      "guest_archetype": "Ingeniero eléctrico jefe de despacho en una operadora ficticia de red inteligente",
+      "visual_theme": "Líneas de transmisión eléctrica fusionadas con hojas verdes y gráficos de flujo energético en equilibrio"
+    },
+    {
+      "episode_number": 16,
+      "release_date": "2027-08-12",
+      "title": "Industria creativa, medios y propiedad intelectual",
+      "latam_region_or_country": "Argentina y México",
+      "topic_summary": "Debatimos el impacto de las herramientas generativas en el diseño, la producción audiovisual, el periodismo y la música latinoamericana. Abordamos los dilemas de derechos de autor y las nuevas formas de colaboración entre artistas y máquinas.",
+      "guest_archetype": "Productora audiovisual y directora de un estudio creativo digital ficticio",
+      "visual_theme": "Paleta de colores vibrantes, cámaras de cine y ondas musicales entrelazadas con pinceladas algorítmicas"
+    },
+    {
+      "episode_number": 17,
+      "release_date": "2027-08-26",
+      "title": "Ciudades resilientes: movilidad urbana y gestión de riesgos",
+      "latam_region_or_country": "Colombia y Chile",
+      "topic_summary": "Vemos cómo la integración de cámaras de tráfico, sensores meteorológicos y modelos predictivos ayuda a gestionar el transporte público y prevenir desastres por inundaciones o sismos. Analizamos un caso ficticio de coordinación de emergencias municipales.",
+      "guest_archetype": "Urbanista y directora de un laboratorio ficticio de planificación metropolitana",
+      "visual_theme": "Vista isométrica de una ciudad latinoamericana con semáforos inteligentes, transporte público y alertas climáticas"
+    },
+    {
+      "episode_number": 18,
+      "release_date": "2027-09-09",
+      "title": "Biodiversidad y conservación: guardianes digitales de los ecosistemas",
+      "latam_region_or_country": "Cuenca Amazónica y Caribe",
+      "topic_summary": "Descubrimos el uso de bioacústica e imágenes satelitales para detectar deforestación ilegal, monitorear especies amenazadas y proteger arrecifes de coral. Destacamos la participación de comunidades locales en la recolección y validación de datos.",
+      "guest_archetype": "Biólogo computacional de una fundación ficticia de conservación ambiental",
+      "visual_theme": "Selva tropical húmeda con sensores acústicos discretos y espectrogramas de cantos de aves en el aire"
+    },
+    {
+      "episode_number": 19,
+      "release_date": "2027-09-23",
+      "title": "Manufactura avanzada y cadenas de suministro regionales",
+      "latam_region_or_country": "México y Brasil",
+      "topic_summary": "Analizamos el fenómeno de la relocalización industrial y cómo las fábricas latinoamericanas implementan control de calidad por visión artificial y robótica colaborativa. Evaluamos el impacto en la productividad y en la seguridad de los operarios.",
+      "guest_archetype": "Director de planta en una empresa ficticia de manufactura automotriz y electrónica",
+      "visual_theme": "Brazo robótico colaborando con una técnica humana en una línea de ensamblaje iluminada con precisión"
+    },
+    {
+      "episode_number": 20,
+      "release_date": "2027-10-07",
+      "title": "Ética práctica: sesgos, equidad y auditoría de algoritmos",
+      "latam_region_or_country": "América Latina (Regional)",
+      "topic_summary": "Profundizamos en metodologías concretas para auditar modelos antes de su despliegue, evitando la discriminación por nivel socioeconómico, género o ubicación geográfica. Revisamos una guía práctica ficticia de evaluación de impacto algorítmico.",
+      "guest_archetype": "Filósofa de la tecnología y auditora líder en una consultora ficticia de ética de datos",
+      "visual_theme": "Un prisma transparente que descompone un flujo de datos complejos en líneas claras y equilibradas"
+    },
+    {
+      "episode_number": 21,
+      "release_date": "2027-10-21",
+      "title": "Turismo sostenible y hospitalidad personalizada",
+      "latam_region_or_country": "Caribe, Perú y República Dominicana",
+      "topic_summary": "Exploramos cómo el sector turístico utiliza pronósticos de afluencia para proteger sitios patrimoniales del sobrecupo y mejorar la experiencia del viajero. Mostramos ejemplos sintéticos de hoteles y operadores locales que optimizan su huella ecológica.",
+      "guest_archetype": "Directora de innovación de un clúster ficticio de turismo sostenible",
+      "visual_theme": "Playas caribeñas y ruinas históricas conectadas por una brújula digital de flujo turístico equilibrado"
+    },
+    {
+      "episode_number": 22,
+      "release_date": "2027-11-04",
+      "title": "Capital de riesgo e inversión en startups de base tecnológica",
+      "latam_region_or_country": "Brasil, México y Colombia",
+      "topic_summary": "Conversamos sobre qué buscan los fondos de inversión en las nuevas empresas tecnológicas de la región más allá de las modas pasajeras. Analizamos métricas de rentabilidad, propiedad de datos y resolución de problemas reales del mercado latinoamericano.",
+      "guest_archetype": "Socia directora de un fondo ficticio de capital semilla enfocado en tecnología profunda",
+      "visual_theme": "Semillas germinando en forma de circuitos luminosos sobre un gráfico ascendente sobrio y elegante"
+    },
+    {
+      "episode_number": 23,
+      "release_date": "2027-11-18",
+      "title": "Ciencia abierta y supercomputación en universidades latinoamericanas",
+      "latam_region_or_country": "Argentina, Chile y México",
+      "topic_summary": "Destacamos el rol de las redes académicas en la investigación de nuevos materiales, farmacología y astronomía mediante cómputo de alto rendimiento. Discutimos cómo vincular mejor la investigación universitaria con el sector productivo local.",
+      "guest_archetype": "Científico de datos principal en un centro universitario ficticio de supercomputación",
+      "visual_theme": "Telescopios astronómicos y estructuras moleculares conectados a un núcleo de supercomputación"
+    },
+    {
+      "episode_number": 24,
+      "release_date": "2027-12-02",
+      "title": "Inclusión y accesibilidad: tecnología para todas las personas",
+      "latam_region_or_country": "Paraguay, Ecuador y El Salvador",
+      "topic_summary": "Presentamos desarrollos enfocados en eliminar barreras para personas con discapacidad visual, auditiva o motriz mediante interfaces de voz, lectura fácil y visión asistida. Reflexionamos sobre el diseño universal desde el inicio de cada proyecto.",
+      "guest_archetype": "Ingeniera de accesibilidad y fundadora de una organización ficticia de tecnología inclusiva",
+      "visual_theme": "Manos interactuando con interfaces táctiles, braille digital y ondas sonoras accesibles en colores de alto contraste"
+    },
+    {
+      "episode_number": 25,
+      "release_date": "2027-12-16",
+      "title": "Casos de éxito integrados: de la prueba de concepto al impacto real",
+      "latam_region_or_country": "América Latina (Regional)",
+      "topic_summary": "Recopilamos las lecciones aprendidas de organizaciones ficticias que lograron escalar sus proyectos tecnológicos superando resistencias culturales y problemas de calidad de datos. Identificamos los factores comunes detrás de las implementaciones exitosas.",
+      "guest_archetype": "Director de estrategia y transformación en una firma consultora regional ficticia",
+      "visual_theme": "Un puente sólido construido con bloques de datos que une dos orillas industriales y comunitarias"
+    },
+    {
+      "episode_number": 26,
+      "release_date": "2027-12-30",
+      "title": "Balance anual y horizonte 2028: hacia una soberanía tecnológica colaborativa",
+      "latam_region_or_country": "América Latina (Regional)",
+      "topic_summary": "Cerramos el año sintetizando los avances en regulación, talento e infraestructura logrados en los 25 episodios anteriores. Proyectamos las prioridades estratégicas para que América Latina no sea solo consumidora, sino creadora de soluciones con identidad propia.",
+      "guest_archetype": "Panel editorial del podcast junto a una exsecretaria ficticia de cooperación tecnológica regional",
+      "visual_theme": "Horizonte al amanecer sobre el continente latinoamericano con líneas de conexión convergiendo hacia el futuro"
+    }
+  ]
+}
